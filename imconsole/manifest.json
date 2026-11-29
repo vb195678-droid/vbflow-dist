@@ -1,45 +1,45 @@
 {
  "product": "imconsole",
  "channel": "stable",
- "version": "1.1.113",
- "build": 246,
+ "version": "1.1.114",
+ "build": 247,
  "minBuild": 134,
  "minMacOS": "26.0",
- "size": 47962991,
- "sha256": "f5eda7387f44b137e1caac924954d064a0c75ed869ba837f42fbf4b80d027fbf",
+ "size": 48233484,
+ "sha256": "a86ac699dbaa4a50373b64cde61481ecbbf180207568ca290e9acde01f3d4cce",
  "parts": [
   {
-   "url": "r246/part-aa",
+   "url": "r247/part-aa",
    "size": 19922944,
-   "sha256": "c855e60bc8666935de6864d539c8c953842b8f4ef499990c906321c0278ba235"
+   "sha256": "f199de03e139e8a75c9e75e823143bf415a231ee5046efc6e6d01cea73cb8b21"
   },
   {
-   "url": "r246/part-ab",
+   "url": "r247/part-ab",
    "size": 19922944,
-   "sha256": "4d2e8965cd9cf75dbf65e7e948b014ea7eddabf4006e8dbf8373354b6b02e431"
+   "sha256": "0b5e2d64577bf1f1dc640bdf9f3ee8586f387e5f40c05d5b7fbb0af122d8f8bd"
   },
   {
-   "url": "r246/part-ac",
-   "size": 8117103,
-   "sha256": "3d21c27ccdd28f8969e1ca1fe08a76dc6362ba3c7712772dd8b5570d20f079af"
+   "url": "r247/part-ac",
+   "size": 8387596,
+   "sha256": "cb2dba7045882bfe51395b06ef6a6f8a5117ae9ca0c7a45ccfcad577afd1b75e"
   }
  ],
- "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r246/VBFlowConsole-1.1.113.zip",
- "serverVersion": "1.1.67",
- "serverSHA256": "78aabb15ef9a182cc35cd97e8f104125d5e0bcd105840658c4e2653ae7f46f54",
+ "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r247/VBFlowConsole-1.1.114.zip",
+ "serverVersion": "1.1.68",
+ "serverSHA256": "e8b7380518e2785921e0a658c4a54ff65de72a7dfeb53ad4a7ab47f2e5b694d6",
  "teamID": "NJ44RP2ZZ8",
- "notes": "本包在 1.1.112 基础上只修一处推送，服务程序 1.1.67，控制面板界面没改。\n一、用「带翻译发送」发的消息，推送里只有普通文字消息才带原文和译文，各截 120 字；阅后即焚、加密、资料共享锁定、带附件的消息，推送里一律不带原文和译文（1.1.112 会把这几类的原文译文整段交给苹果推送）。阅后即焚群里的普通消息照旧按普通文字处理。消息本身的收发、补拉、翻译内容都不变。\n本包最终包上没测到的（真机未测）：装好后控制面板自己弹认本人框、输密码升服务程序那一路没走（测试服务器的服务程序是经后台升级助手那一路换成 1.1.67 的）；App 里点「现在更新」后的系统认本人框（输密码）；系统真登录项（注销再登录）；推送只在服务器这头生成、截下来核对，没真送到苹果和手机。\n1.1.110 起就没测到、本包仍没测到的：入口二（新增企业号›从备份恢复）和同机恢复在正式包上没测到；断网、断电真机未测。\n已知老问题：冻结清单 CP-锁-01 的文字和现状对不上，另查，不是本包改的。",
- "releasedAt": "2026-11-28T22:13:45Z",
+ "notes": "本包在 1.1.113 基础上加四处，服务程序 1.1.68，控制面板界面没改。\n一、单个文件上限从 100MB 提到 500MB（PDF 一样）。服务器按网关实际能收多大来告诉手机、电脑能发多大；控制面板会把网关的收件上限自动补到 560MB（原来补成 520MB 的也一起补上），补好后服务器一两分钟内自己改成 500MB，不用重启；控制面板点到哪台企业号就补哪台。注意：装回 1.1.113 及更早的控制面板会把网关写回 110MB，服务器随之回到 100MB。跨机构互发仍是 100MB。\n二、还没升级的老手机、老电脑收到 100MB 以上的文件：文件名前面会提示「请用新版或电脑打开」「请升级到新版后打开」，点下载会提示同样的话，不会去下整份。\n三、阅毕即焚群里的消息，推送只显示「[阅毕即焚群消息]」，不带原文和译文；消息里带上「这是阅毕即焚群」的标记，新版手机、电脑据此处理。\n四、拿一对一会话的号去查群，群成员收到「这不是群聊」，不再报找不到；举报单上带会话名；审核员能取带章公司的登录链接；附件备份跳过上传中的临时文件。\n本包最终包上没测到的（真机未测）：装好后控制面板自己弹认本人框、输密码升服务程序那一路没走（测试服务器的服务程序是经后台升级助手那一路换成 1.1.68 的）；App 里点「现在更新」后的系统认本人框（输密码）；系统真登录项（注销再登录）；推送只在服务器这头生成、截下来核对，没真送到苹果和手机；100MB 以上文件只在本机一次性网关（包里的 Caddy、560MB）后面传过 200MB，没在真企业号的网关上传过 500MB；退回 1.1.67 那一路没实际走；跨机构 100MB 上限、真手机和真电脑客户端接这台服务器没测。\n1.1.110 起就没测到、本包仍没测到的：入口二（新增企业号›从备份恢复）和同机恢复在正式包上没测到；断网、断电真机未测。\n已知没改：阅毕即焚群推送正文已是占位，但推送标题仍带群名。\n退回注意：1.1.68 带新的数据库升级（举报表），又放开了 100MB 以上文件。退回 1.1.67 要用升级前自动做的数据库备份换回；退回期间已存的大文件，1.1.67 没有老客户端提示，老手机会去下整份。\n已知老问题：冻结清单 CP-锁-01 的文字和现状对不上，另查，不是本包改的。\n本包发布依据：Boss 2026-11-29 15:29:00 在幕僚长窗口（会话记录 606fbeb4 第 3442 行）弹框点「放行：发服务器 1.1.114（建议）」；发包令为幕僚长窗口（606fbeb4 第 2997 行）11:24:46 定。",
+ "releasedAt": "2026-11-29T07:32:23Z",
  "rollout": 100,
  "mirrors": [
   "https://47.117.8.76/vbflow-dist/imconsole/",
-  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r246/imconsole/",
-  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r246/imconsole/",
-  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r246/imconsole/",
-  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r246/imconsole/",
-  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r246/imconsole/",
-  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r246/imconsole/",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r246/imconsole/",
-  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r246/imconsole/"
+  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
+  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
+  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
+  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
+  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
+  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r247/imconsole/",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r247/imconsole/",
+  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r247/imconsole/"
  ]
 }
