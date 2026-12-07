@@ -1,45 +1,45 @@
 {
  "product": "imconsole",
  "channel": "stable",
- "version": "1.1.114",
- "build": 247,
+ "version": "1.1.116",
+ "build": 249,
  "minBuild": 134,
  "minMacOS": "26.0",
- "size": 48233484,
- "sha256": "a86ac699dbaa4a50373b64cde61481ecbbf180207568ca290e9acde01f3d4cce",
+ "size": 48633098,
+ "sha256": "0aee26514be7a9a6f52032f42500ec11b095ac938c52f93fce6223b35c70b547",
  "parts": [
   {
-   "url": "r247/part-aa",
+   "url": "r249/part-aa",
    "size": 19922944,
-   "sha256": "f199de03e139e8a75c9e75e823143bf415a231ee5046efc6e6d01cea73cb8b21"
+   "sha256": "ed312182430cee7b1dd36a125aef3a4a4c904f7d150a8903ccd411fa8f23e33e"
   },
   {
-   "url": "r247/part-ab",
+   "url": "r249/part-ab",
    "size": 19922944,
-   "sha256": "0b5e2d64577bf1f1dc640bdf9f3ee8586f387e5f40c05d5b7fbb0af122d8f8bd"
+   "sha256": "2de0a25ae17ef30073c0725da13e3d360d6c17c6a0272ada94b339728f4d9094"
   },
   {
-   "url": "r247/part-ac",
-   "size": 8387596,
-   "sha256": "cb2dba7045882bfe51395b06ef6a6f8a5117ae9ca0c7a45ccfcad577afd1b75e"
+   "url": "r249/part-ac",
+   "size": 8787210,
+   "sha256": "ba2e0cdb38c78377314cdb7dbb2d71051a524884478c350c321c8e2b325523d3"
   }
  ],
- "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r247/VBFlowConsole-1.1.114.zip",
- "serverVersion": "1.1.68",
- "serverSHA256": "e8b7380518e2785921e0a658c4a54ff65de72a7dfeb53ad4a7ab47f2e5b694d6",
+ "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r249/VBFlowConsole-1.1.116.zip",
+ "serverVersion": "1.1.70",
+ "serverSHA256": "5feb720e4ffafa2b90063b57cb11c73d312c595e12b74c6fa267d003c1fe5ad6",
  "teamID": "NJ44RP2ZZ8",
- "notes": "本包在 1.1.113 基础上加四处，服务程序 1.1.68，控制面板界面没改。\n一、单个文件上限从 100MB 提到 500MB（PDF 一样）。服务器按网关实际能收多大来告诉手机、电脑能发多大；控制面板会把网关的收件上限自动补到 560MB（原来补成 520MB 的也一起补上），补好后服务器一两分钟内自己改成 500MB，不用重启；控制面板点到哪台企业号就补哪台。注意：装回 1.1.113 及更早的控制面板会把网关写回 110MB，服务器随之回到 100MB。跨机构互发仍是 100MB。\n二、还没升级的老手机、老电脑收到 100MB 以上的文件：文件名前面会提示「请用新版或电脑打开」「请升级到新版后打开」，点下载会提示同样的话，不会去下整份。\n三、阅毕即焚群里的消息，推送只显示「[阅毕即焚群消息]」，不带原文和译文；消息里带上「这是阅毕即焚群」的标记，新版手机、电脑据此处理。\n四、拿一对一会话的号去查群，群成员收到「这不是群聊」，不再报找不到；举报单上带会话名；审核员能取带章公司的登录链接；附件备份跳过上传中的临时文件。\n本包最终包上没测到的（真机未测）：装好后控制面板自己弹认本人框、输密码升服务程序那一路没走（测试服务器的服务程序是经后台升级助手那一路换成 1.1.68 的）；App 里点「现在更新」后的系统认本人框（输密码）；系统真登录项（注销再登录）；推送只在服务器这头生成、截下来核对，没真送到苹果和手机；100MB 以上文件只在本机一次性网关（包里的 Caddy、560MB）后面传过 200MB，没在真企业号的网关上传过 500MB；退回 1.1.67 那一路没实际走；跨机构 100MB 上限、真手机和真电脑客户端接这台服务器没测。\n1.1.110 起就没测到、本包仍没测到的：入口二（新增企业号›从备份恢复）和同机恢复在正式包上没测到；断网、断电真机未测。\n已知没改：阅毕即焚群推送正文已是占位，但推送标题仍带群名。\n退回注意：1.1.68 带新的数据库升级（举报表），又放开了 100MB 以上文件。退回 1.1.67 要用升级前自动做的数据库备份换回；退回期间已存的大文件，1.1.67 没有老客户端提示，老手机会去下整份。\n已知老问题：冻结清单 CP-锁-01 的文字和现状对不上，另查，不是本包改的。\n本包发布依据：Boss 2026-11-29 15:29:00 在幕僚长窗口（会话记录 606fbeb4 第 3442 行）弹框点「放行：发服务器 1.1.114（建议）」；发包令为幕僚长窗口（606fbeb4 第 2997 行）11:24:46 定。",
- "releasedAt": "2026-11-29T07:32:23Z",
+ "notes": "本包在 1.1.114 基础上，服务程序从 1.1.68 升到 1.1.70。控制面板界面有变化，都属下面一、二、四条，逐处写在各条下面；冻结清单里登记过的功能没动。\n一、中国大陆的企业：新装（还没领号）且电脑在中国大陆时，到上海的国内登记处领号（8 开头），登记信息存上海；临时通道和牵线走上海，不经香港、新加坡。已经领过号的不变。界面：国内临时通道开通流程里的提示文字（「外面还连不上」「国内临时通道还没开通」「登记没成功，再试一次」等）和中转机报错文字。\n二、问题报告、测试连接报告默认不发给又田，要超管自己打开；发的时候只带固定几项（版本、种类、时间等），不带网络地址；员工反馈原文只留在本公司服务器，不转又田（依据规则总册 07-服务器与数据.md RL-07-020，Boss 11-30 原话，记录 6023eaff 第 5464、5718、6117 行，11-30 06:58、07:01、07:07）。界面：\n- 初始导航第 1 步「设超级管理员」页顶上说明换成「这台服务器给又田的只有这些」。\n- 初始导航各页最下面「自动上报」一段改成「同意自动把软件问题发给又田」默认关，红字加「去公司设定：打开」。\n- 设置 › 公司设定：联系邮箱一栏拿掉；开关改名「同意自动把软件问题发给又田」，默认关，打开先弹「把这些发给又田？」确认框（发送、不发送）；新增「测试连接报告」编号输入和「把这份测试连接报告发给又田」按钮；分组标题改「发给又田的信息」，告知文字整段换。\n- 设置 › 诊断报告：每条报告新增「把这条问题发给又田」按钮和发送状态文字。\n- 帮助：问题反馈几句提示和「没发出」状态文字改写。\n- 又田总控（开发者后台）客户详情：去掉公司块、联系邮箱、员工人数、「连接（最近一次报到）」块，新增「试用到期」，「自动上报问题」改叫「同意自动发问题」；左栏去掉「客户分布」；重复判定页和每台里的公司名、邮箱行跟着改。\n三、不同地区登记的两家企业之间打洞，按对方那一组的牵线和证书走，牵线按登记处的章核对，不再先到先得。界面没变。\n四、服务器运行记录和稳定统计；路由回包写法改成躲开编译器误优化的写法。界面：首页「服务器健康」最上面多一行「运行记录」；帮助里新增一步「看运行记录」。\n已知老问题：冻结清单 CP-锁-01 的文字和现状对不上，另查，不是本包改的。\n本包封定依据：幕僚长窗口（01c1797b 第 2321 行）2026-12-03 13:00:44 定「控制面板版本先编好、测好、封定，往外发也等那次一起放行」，台账令 45feffb80727。往外发已由 Boss 12-07 16:56 放行。",
+ "releasedAt": "2026-12-07T09:07:46Z",
  "rollout": 100,
  "mirrors": [
   "https://47.117.8.76/vbflow-dist/imconsole/",
-  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
-  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
-  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
-  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
-  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r247/imconsole/",
-  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r247/imconsole/",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r247/imconsole/",
-  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r247/imconsole/"
+  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
+  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
+  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
+  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
+  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
+  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r249/imconsole/",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r249/imconsole/",
+  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r249/imconsole/"
  ]
 }
