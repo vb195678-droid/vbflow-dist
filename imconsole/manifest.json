@@ -1,45 +1,45 @@
 {
  "product": "imconsole",
  "channel": "stable",
- "version": "1.1.116",
- "build": 249,
+ "version": "1.1.118",
+ "build": 251,
  "minBuild": 134,
  "minMacOS": "26.0",
- "size": 48633098,
- "sha256": "0aee26514be7a9a6f52032f42500ec11b095ac938c52f93fce6223b35c70b547",
+ "size": 48752397,
+ "sha256": "5b7fc47b2c1f43856552d1173af2cff019c973c237c8af677b2139eaec49b288",
  "parts": [
   {
-   "url": "r249/part-aa",
+   "url": "r251/part-aa",
    "size": 19922944,
-   "sha256": "ed312182430cee7b1dd36a125aef3a4a4c904f7d150a8903ccd411fa8f23e33e"
+   "sha256": "00af768789fc0dfde3f24e0b5b7ed2a6f5c220f5918152c8179c9f8b015a3d6c"
   },
   {
-   "url": "r249/part-ab",
+   "url": "r251/part-ab",
    "size": 19922944,
-   "sha256": "2de0a25ae17ef30073c0725da13e3d360d6c17c6a0272ada94b339728f4d9094"
+   "sha256": "4e6cbb8301c33d5e4afbfdc4b483df2a2ddb8acc01d348e5c761ddb2b7427cf5"
   },
   {
-   "url": "r249/part-ac",
-   "size": 8787210,
-   "sha256": "ba2e0cdb38c78377314cdb7dbb2d71051a524884478c350c321c8e2b325523d3"
+   "url": "r251/part-ac",
+   "size": 8906509,
+   "sha256": "445515bb365e37390ba2409db06538f73ae448f03adb0418311957d72767ba57"
   }
  ],
- "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r249/VBFlowConsole-1.1.116.zip",
- "serverVersion": "1.1.70",
- "serverSHA256": "5feb720e4ffafa2b90063b57cb11c73d312c595e12b74c6fa267d003c1fe5ad6",
+ "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r251/VBFlowConsole-1.1.118.zip",
+ "serverVersion": "1.1.77",
+ "serverSHA256": "597e4bc04a7cd7296dc7a7482028c5c5d8e69e1d627d5af128f328f5f099ecae",
  "teamID": "NJ44RP2ZZ8",
- "notes": "本包在 1.1.114 基础上，服务程序从 1.1.68 升到 1.1.70。控制面板界面有变化，都属下面一、二、四条，逐处写在各条下面；冻结清单里登记过的功能没动。\n一、中国大陆的企业：新装（还没领号）且电脑在中国大陆时，到上海的国内登记处领号（8 开头），登记信息存上海；临时通道和牵线走上海，不经香港、新加坡。已经领过号的不变。界面：国内临时通道开通流程里的提示文字（「外面还连不上」「国内临时通道还没开通」「登记没成功，再试一次」等）和中转机报错文字。\n二、问题报告、测试连接报告默认不发给又田，要超管自己打开；发的时候只带固定几项（版本、种类、时间等），不带网络地址；员工反馈原文只留在本公司服务器，不转又田（依据规则总册 07-服务器与数据.md RL-07-020，Boss 11-30 原话，记录 6023eaff 第 5464、5718、6117 行，11-30 06:58、07:01、07:07）。界面：\n- 初始导航第 1 步「设超级管理员」页顶上说明换成「这台服务器给又田的只有这些」。\n- 初始导航各页最下面「自动上报」一段改成「同意自动把软件问题发给又田」默认关，红字加「去公司设定：打开」。\n- 设置 › 公司设定：联系邮箱一栏拿掉；开关改名「同意自动把软件问题发给又田」，默认关，打开先弹「把这些发给又田？」确认框（发送、不发送）；新增「测试连接报告」编号输入和「把这份测试连接报告发给又田」按钮；分组标题改「发给又田的信息」，告知文字整段换。\n- 设置 › 诊断报告：每条报告新增「把这条问题发给又田」按钮和发送状态文字。\n- 帮助：问题反馈几句提示和「没发出」状态文字改写。\n- 又田总控（开发者后台）客户详情：去掉公司块、联系邮箱、员工人数、「连接（最近一次报到）」块，新增「试用到期」，「自动上报问题」改叫「同意自动发问题」；左栏去掉「客户分布」；重复判定页和每台里的公司名、邮箱行跟着改。\n三、不同地区登记的两家企业之间打洞，按对方那一组的牵线和证书走，牵线按登记处的章核对，不再先到先得。界面没变。\n四、服务器运行记录和稳定统计；路由回包写法改成躲开编译器误优化的写法。界面：首页「服务器健康」最上面多一行「运行记录」；帮助里新增一步「看运行记录」。\n已知老问题：冻结清单 CP-锁-01 的文字和现状对不上，另查，不是本包改的。\n本包封定依据：幕僚长窗口（01c1797b 第 2321 行）2026-12-03 13:00:44 定「控制面板版本先编好、测好、封定，往外发也等那次一起放行」，台账令 45feffb80727。往外发已由 Boss 12-07 16:56 放行。",
- "releasedAt": "2026-12-07T09:07:46Z",
+ "notes": "一、升级提醒：控制面板没打开，有新版本也会自己弹出提醒窗；开着「自动更新」的也照样提醒。每小时检查一次。\n二、自动升级：打开「自动更新」后，夜里 2 点到 5 点没人用的时候，控制面板和各个又田企业号都会自动升级，先升控制面板。新版发布满 24 小时才自动装。\n三、第一次装好、或者装完新版，会问一次要不要自动升级。默认关着，随时可以改。\n四、报警只弹一个窗口，写明累计几次；安装和升级页写的是每台现在真正在跑的版本；一台电脑只装一套控制面板。\n五、服务程序升到 1.1.77：阅后删消息群；群规和话题说明；只选自己也能建群；两种群的时间都能自定义；举报可以转给对方公司处理。",
+ "releasedAt": "2026-12-29T07:28:00Z",
  "rollout": 100,
  "mirrors": [
   "https://47.117.8.76/vbflow-dist/imconsole/",
-  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
-  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
-  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
-  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
-  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r249/imconsole/",
-  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r249/imconsole/",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r249/imconsole/",
-  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r249/imconsole/"
+  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
+  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
+  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
+  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
+  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
+  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r251/imconsole/",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r251/imconsole/",
+  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r251/imconsole/"
  ]
 }
