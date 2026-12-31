@@ -1,45 +1,45 @@
 {
  "product": "imconsole",
  "channel": "stable",
- "version": "1.1.118",
- "build": 251,
+ "version": "1.1.122",
+ "build": 255,
  "minBuild": 134,
  "minMacOS": "26.0",
- "size": 48752397,
- "sha256": "5b7fc47b2c1f43856552d1173af2cff019c973c237c8af677b2139eaec49b288",
+ "size": 48926062,
+ "sha256": "c74c3151096f1de8ace09abcea004ffbaca3d378a41e8f7db3dd638b57438d14",
  "parts": [
   {
-   "url": "r251/part-aa",
+   "url": "r255/part-aa",
    "size": 19922944,
-   "sha256": "00af768789fc0dfde3f24e0b5b7ed2a6f5c220f5918152c8179c9f8b015a3d6c"
+   "sha256": "f7e58caf13f5d309b6283dbcab75c8476452338fdd90118a7197ac2fd2de9930"
   },
   {
-   "url": "r251/part-ab",
+   "url": "r255/part-ab",
    "size": 19922944,
-   "sha256": "4e6cbb8301c33d5e4afbfdc4b483df2a2ddb8acc01d348e5c761ddb2b7427cf5"
+   "sha256": "78d38c441ece9a3e80dabb9931089b9b7306a6921900b3cb21fed11da9a88de1"
   },
   {
-   "url": "r251/part-ac",
-   "size": 8906509,
-   "sha256": "445515bb365e37390ba2409db06538f73ae448f03adb0418311957d72767ba57"
+   "url": "r255/part-ac",
+   "size": 9080174,
+   "sha256": "37ce665bcceb144fdd6ebfbd26e7a1a31c71e0a2f1bc7069b8d0780002e4afae"
   }
  ],
- "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r251/VBFlowConsole-1.1.118.zip",
- "serverVersion": "1.1.77",
- "serverSHA256": "597e4bc04a7cd7296dc7a7482028c5c5d8e69e1d627d5af128f328f5f099ecae",
+ "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r255/VBFlowConsole-1.1.122.zip",
+ "serverVersion": "1.1.78",
+ "serverSHA256": "b14cb063b47e27c57eb4b2ff70b4a194d0928378f0ddbe0eca52015d791ce2a2",
  "teamID": "NJ44RP2ZZ8",
- "notes": "一、升级提醒：控制面板没打开，有新版本也会自己弹出提醒窗；开着「自动更新」的也照样提醒。每小时检查一次。\n二、自动升级：打开「自动更新」后，夜里 2 点到 5 点没人用的时候，控制面板和各个又田企业号都会自动升级，先升控制面板。新版发布满 24 小时才自动装。\n三、第一次装好、或者装完新版，会问一次要不要自动升级。默认关着，随时可以改。\n四、报警只弹一个窗口，写明累计几次；安装和升级页写的是每台现在真正在跑的版本；一台电脑只装一套控制面板。\n五、服务程序升到 1.1.77：阅后删消息群；群规和话题说明；只选自己也能建群；两种群的时间都能自定义；举报可以转给对方公司处理。",
- "releasedAt": "2026-12-29T07:28:00Z",
+ "notes": "一、修好「点了安装更新，装好又弹出来」：软件是用这台电脑的另一个登录名装的时候，以前换不成新版也不说原因，还一直弹。装上这一版以后，再升级会请您输这台电脑的管理员密码来换；没换成会写清原因，同一个新版一天内不再反复弹。碰到这个问题的电脑，这一次还要用当初装软件的那个登录名来升。\n二、「自动更新」开关挪到「安装和升级」页最上面。\n三、「升级记录」右边多了「递交」，点一下、确认后就把升级记录发给又田。旁边还有「没升成时自动报给又田」，默认关着，打开后哪次没升成会自动报给又田。记录只留 30 天，过期自动清掉。\n四、企业号列表里「初始导航」做完几步、还差哪几步，和点进去看到的一样了。\n五、一台电脑上有好几个又田企业号时，没点进去的那几个，现在也会真查有没有问题（比如很久没备份成功、试用到期），不再一律写「正常」；还没查完写「正在查」。\n六、修好一个会反复断线的问题：这台电脑改过名字以后，升级可能让服务器入口每分钟左右重启一次，外面的同事跟着断线。装上这一版会自动改好；手机存的旧名字也接着认，在公司或家里能照常走局域网。\n七、自动修复更稳：重启过一次还没好，先等十分钟再试；入口真的停了，照样马上重启。\n八、列表里的编号不再随筛选变；升级时间统一写成中文日期。\n九、修好首页顶上的误报：服务器好好的，切换页面或切换企业号时，顶上却闪出一条「连不上服务器」。\n十、修好一处连接毛病：直连通道有时查不到自己的外网地址，外面的同事只能绕中转。现在能查到了，连不上时照样走中转。",
+ "releasedAt": "2026-12-31T00:07:58Z",
  "rollout": 100,
  "mirrors": [
   "https://47.117.8.76/vbflow-dist/imconsole/",
-  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
-  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
-  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
-  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
-  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r251/imconsole/",
-  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r251/imconsole/",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r251/imconsole/",
-  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r251/imconsole/"
+  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r255/imconsole/",
+  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r255/imconsole/",
+  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r255/imconsole/",
+  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r255/imconsole/",
+  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r255/imconsole/",
+  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r255/imconsole/",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r255/imconsole/",
+  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r255/imconsole/"
  ]
 }
