@@ -1,45 +1,45 @@
 {
  "product": "imconsole",
  "channel": "stable",
- "version": "1.1.123",
- "build": 256,
+ "version": "1.1.125",
+ "build": 258,
  "minBuild": 134,
  "minMacOS": "26.0",
- "size": 48933201,
- "sha256": "3228bacf2e1c8041bb9b97ae6a05efdbf74db58f801fd73a9a870bf6f617e5b9",
+ "size": 48978794,
+ "sha256": "5a52484e9162571d31fdbf04a8a2e18c3eac62f5782c7dbff28ab8917e3b6d1b",
  "parts": [
   {
-   "url": "r256/part-aa",
+   "url": "r258/part-aa",
    "size": 19922944,
-   "sha256": "cfc94bebdb7f764958bd6c441c04bccf6ec1ad774030e6e06efc1b3a54cd5f40"
+   "sha256": "c40be917d7f6e59d8274c1eeb5258cc199bd1bc5d9bba4869af9527362c3c509"
   },
   {
-   "url": "r256/part-ab",
+   "url": "r258/part-ab",
    "size": 19922944,
-   "sha256": "048911671002c83788e3fa90452dd221da612a085c86e7400b8092c709157260"
+   "sha256": "ca94909f1fe81a5224ddd4a5cc81cc288a02cb71681b446a78acb260bf1d5c04"
   },
   {
-   "url": "r256/part-ac",
-   "size": 9087313,
-   "sha256": "7c1a00b82f771665dead945e6def4a61137d89d4d49f43adc337a96f67964894"
+   "url": "r258/part-ac",
+   "size": 9132906,
+   "sha256": "32ddf5e56f2151e65f51cfa0a6b21afd69d832dc2aef6c57017ddbf5e2319656"
   }
  ],
- "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r256/VBFlowConsole-1.1.123.zip",
+ "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r258/VBFlowConsole-1.1.125.zip",
  "serverVersion": "1.1.78",
- "serverSHA256": "251f0aaad8585f059cad51104156f02ac02c8c96d0e689c3ba6a62ba8487e91f",
+ "serverSHA256": "084d372b7267ebfffb1d4ea4056de3e3e56a6f50c3ab7b4d02500fe8fa4ef6a3",
  "teamID": "NJ44RP2ZZ8",
- "notes": "一、装上这一版以后，往后再升级更稳：换到一半没换成、或者突然断电，「应用程序」里都还有一份又田服务器，不会空掉。双击这一版的安装盘来装，当次就是这样。\n二、没装上的时候说清原因：是点了取消、管理员密码不对，还是新版没能放进去。\n三、发送记录前的确认框，写准了保存多久、带什么编号。",
- "releasedAt": "2026-12-31T02:29:35Z",
+ "notes": "一、换新版换到一半被关掉，再打开会自己接着做完，已经换好的又田企业号不会再断线。\n二、正在备份时换新版，会等备份做完再动。\n三、哪个又田企业号的后台启动程序没更新成功，会在它自己的「提醒」页写出来，点「再试一次」就行。\n四、正在升级时又双击安装盘，会告诉您先等一等。\n五、在升级确认框点了「取消」，不再一直写「正在检查更新…」。",
+ "releasedAt": "2026-12-31T21:32:24Z",
  "rollout": 100,
  "mirrors": [
   "https://47.117.8.76/vbflow-dist/imconsole/",
-  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r256/imconsole/",
-  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r256/imconsole/",
-  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r256/imconsole/",
-  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r256/imconsole/",
-  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r256/imconsole/",
-  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r256/imconsole/",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r256/imconsole/",
-  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r256/imconsole/"
+  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
+  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
+  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
+  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
+  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
+  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r258/imconsole/",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r258/imconsole/",
+  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r258/imconsole/"
  ]
 }
