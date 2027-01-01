@@ -1,45 +1,44 @@
 {
  "product": "imconsole",
  "channel": "stable",
- "version": "1.1.125",
- "build": 258,
+ "version": "1.1.126",
+ "build": 259,
  "minBuild": 134,
  "minMacOS": "26.0",
- "size": 48978794,
- "sha256": "5a52484e9162571d31fdbf04a8a2e18c3eac62f5782c7dbff28ab8917e3b6d1b",
+ "size": 49049205,
+ "sha256": "f9328a3608f878418ee7a3c1071cbdedaea851e6c7c57400472c1d56f13efc14",
  "parts": [
   {
-   "url": "r258/part-aa",
+   "url": "r259/part-aa",
    "size": 19922944,
-   "sha256": "c40be917d7f6e59d8274c1eeb5258cc199bd1bc5d9bba4869af9527362c3c509"
+   "sha256": "b7c8e33ab956199da064c3a083a79aaabcc2d1ba56fd7f3b508613a6b6fb2dda"
   },
   {
-   "url": "r258/part-ab",
+   "url": "r259/part-ab",
    "size": 19922944,
-   "sha256": "ca94909f1fe81a5224ddd4a5cc81cc288a02cb71681b446a78acb260bf1d5c04"
+   "sha256": "6a2db0448fdff229193a7ff5610a484e9d3d194f5bc0e3057df190a91eaf9ebf"
   },
   {
-   "url": "r258/part-ac",
-   "size": 9132906,
-   "sha256": "32ddf5e56f2151e65f51cfa0a6b21afd69d832dc2aef6c57017ddbf5e2319656"
+   "url": "r259/part-ac",
+   "size": 9203317,
+   "sha256": "75bc125619a4e0a6ad8176afa570789a76b07b69f1a5a5990c06e15608103ddd"
   }
  ],
- "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r258/VBFlowConsole-1.1.125.zip",
- "serverVersion": "1.1.78",
- "serverSHA256": "084d372b7267ebfffb1d4ea4056de3e3e56a6f50c3ab7b4d02500fe8fa4ef6a3",
+ "fullURL": "https://github.com/vb195678-droid/vbflow-dist/releases/download/imconsole-r259/VBFlowConsole-1.1.126.zip",
+ "serverVersion": "1.1.80",
+ "serverSHA256": "f9bc1c44597d618bfd536526af4d0e25594f90a8a2fa12809c441cbd29e1326e",
  "teamID": "NJ44RP2ZZ8",
- "notes": "一、换新版换到一半被关掉，再打开会自己接着做完，已经换好的又田企业号不会再断线。\n二、正在备份时换新版，会等备份做完再动。\n三、哪个又田企业号的后台启动程序没更新成功，会在它自己的「提醒」页写出来，点「再试一次」就行。\n四、正在升级时又双击安装盘，会告诉您先等一等。\n五、在升级确认框点了「取消」，不再一直写「正在检查更新…」。",
- "releasedAt": "2026-12-31T21:32:24Z",
+ "notes": "一、换新版时要是一直等不到备份做完，最多等 6 小时，会照实告诉您没更新，不再一直等下去。\n二、换到一半停下的又田企业号，正在备份时也会先把它恢复好；正常的那几家不受影响。\n三、「提醒」里的话改得更好懂，写清您要不要动手。\n四、两本说明书合成一本。\n五、同一个账号在几台设备上，「群归到谁名下」会自动保持一致。\n\n六、换新版万一没成、自动退回旧版时，又田企业号会自己恢复，不会一直停着；恢复备份后也一样。",
+ "releasedAt": "2027-01-01T14:06:51Z",
  "rollout": 100,
  "mirrors": [
   "https://47.117.8.76/vbflow-dist/imconsole/",
-  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
-  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
-  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
-  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
-  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r258/imconsole/",
-  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r258/imconsole/",
-  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r258/imconsole/",
-  "https://ghfast.top/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r258/imconsole/"
+  "https://fastly.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r259/imconsole/",
+  "https://cdn.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r259/imconsole/",
+  "https://testingcf.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r259/imconsole/",
+  "https://gcore.jsdelivr.net/gh/vb195678-droid/vbflow-dist@imconsole-r259/imconsole/",
+  "https://cdn.jsdmirror.com/gh/vb195678-droid/vbflow-dist@imconsole-r259/imconsole/",
+  "https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r259/imconsole/",
+  "https://gh-proxy.com/https://raw.githubusercontent.com/vb195678-droid/vbflow-dist/imconsole-r259/imconsole/"
  ]
 }
